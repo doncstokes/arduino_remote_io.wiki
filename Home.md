@@ -1,4 +1,4 @@
-Welcome to the arduino_remote_io wiki!
+#Welcome to the arduino_remote_io wiki!
 
 This project has developed a program that runs in the Arduino UNO which allows the Arduino to provide remote input / output (I/O).  This is valuable because contemporary PCs lack any I/O pins.  (These were available in the past as part of the parallel printer interface.)
 
