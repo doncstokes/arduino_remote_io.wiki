@@ -8,3 +8,4 @@
 * [Begin Continuous Digital Read](Begin-Digital-Read-Command)
 * [Stop Continuous Digital Read](Stop-Digital-Read-Command)
 * [Get Version](Version-Command)
+[Troubleshooting](Troubleshooting)  
