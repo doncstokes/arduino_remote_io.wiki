@@ -1,0 +1,19 @@
+# Begin Digital Read Command
+
+This command will continuously send the same responses as the [Digital Read Command](Digital-Read-Command).
+
+THIS COMMAND IS NOT RECOMMENDED!  The continuous responses send a large amount of data to the host. This could cause buffering on the host and stale data may be processed.
+
+## Command Syntax
+
+"B;"
+
+## Response
+
+See response for the [Digital Read Command](Digital-Read-Command).
+
+## Example
+
+Command: B;
+
+Response: See response for the [Digital Read Command](Digital-Read-Command).
