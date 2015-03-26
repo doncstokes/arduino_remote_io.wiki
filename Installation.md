@@ -26,8 +26,10 @@ You will be prompted for the administrator password because installing software 
 
 ## Start the Arduino IDE
 
-The name of the Arduino IDE executable is "arduino".  Start it the same way you would for any other application (Icon on the task bar, HUD, command line, ...).  The first time you start it, you will probably need to adjust a few settings.  Use the Tools/Board menu item and select the "Arduino UNO".  I am assuming you have an Arduino UNO.  The remote IO program may work on other types of Arduinos, but I have not tried it.  The program would probably need some tweaking for pin differences.
+The name of the Arduino IDE executable is "arduino".  Start it the same way you would for any other application (Icon on the task bar, HUD, command line, ...).  The first time you start it, you will probably need to adjust a few settings.  Use the Tools/Board menu item and select the "Arduino UNO".  I am assuming you have an Arduino UNO.  The remote IO program may work on other types of Arduinos, but I have not tried it.  The program would probably need some tweaking for pin differences.  The Tools/Serial Port menu item specifies which serial port to use.  On my Ubuntu GNU/Linux system, the device is /dev/ttyACM0.
 
 ## Upload the aurduino_remote_io executable into the Arduino UNO
 
-Once you have started the Arduino IDE, select the File/Open menu item and navigate to the arduino_remote_io.ino file from the first step and open it.  If the IDE tells you the arduino_remote_io.ino file needs to be in a directory named arduino_remote_io, it will offer to move it - let it.  Now you should see the source code in the IDE.  
+Once you have started the Arduino IDE, select the File/Open menu item and navigate to the arduino_remote_io.ino file from the first step and open it.  If the IDE tells you the arduino_remote_io.ino file needs to be in a directory named arduino_remote_io, it will offer to move it - let it.  Now you should see the source code in the IDE.  Use the File/Upload menu item to compile and transfer the executable to the Arduino UNO.  If it worked, you should see a message that says "Done uploading".  Hopefully, you will see no errors.  If you do, one cause may be trouble communicating with the Arduino UNO board.  Sometimes, I use a terminal program to communicate with the Arduino UNO.  If I forget to close it, the port is owned by the terminal program and the IDE cannot access it.  The solution is to simply close the terminal program and retry the operation in the IDE.
+
+ minicom -D /dev/ttyACM0 -b 115200
