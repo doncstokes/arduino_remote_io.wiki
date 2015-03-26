@@ -26,8 +26,8 @@ You will be prompted for the administrator password because installing software 
 
 ## Start the Arduino IDE
 
-The name of the Arduino IDE executable is "arduino".  Start it the same way you would for any other application (Icon on the task bar, HUD, command line, ...).
+The name of the Arduino IDE executable is "arduino".  Start it the same way you would for any other application (Icon on the task bar, HUD, command line, ...).  The first time you start it, you will probably need to adjust a few settings.  Use the Tools/Board menu item and select the "Arduino UNO".  I am assuming you have an Arduino UNO.  The remote IO program may work on other types of Arduinos, but I have not tried it.  The program would probably need some tweaking for pin differences.
 
 ## Upload the aurduino_remote_io executable into the Arduino UNO
 
-Once you have started the Arduino IDE, select the File/Open menu item and navigate to the arduino_remote_io.ino file from the first step.  Once opened, you should see the source code in the IDE.
+Once you have started the Arduino IDE, select the File/Open menu item and navigate to the arduino_remote_io.ino file from the first step and open it.  If the IDE tells you the arduino_remote_io.ino file needs to be in a directory named arduino_remote_io, it will offer to move it - let it.  Now you should see the source code in the IDE.  
