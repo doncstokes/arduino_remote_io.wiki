@@ -1,5 +1,6 @@
 [Home](https://github.com/doncstokes/arduino_remote_io/wiki)  
 [Installation](Installation)  
+[Troubleshooting](Troubleshooting)  
 [Pins](Pins)  
 [Commands](Commands)  
 * [Digital Read](Digital-Read-Command)
@@ -7,5 +8,4 @@
 * [Analog Read](Analog-Read-Command)
 * [Begin Continuous Digital Read](Begin-Digital-Read-Command)
 * [Stop Continuous Digital Read](Stop-Digital-Read-Command)
-* [Get Version](Version-Command)  
-[Troubleshooting](Troubleshooting)  
+* [Get Version](Version-Command)
