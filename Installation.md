@@ -38,7 +38,7 @@ The Arduino IDE has a built-in serial terminal.  To access it, use the Tools/Ser
 
 ## Experimenting with a Terminal
 
-The Arduino Serial Monitor works great for testing the remote IO as described above.  Once the program is uploaded into the Arduino UNO, you don't need the Arduino IDE anymore.  You can use a simple terminal program instead.  I use minicom from the command line.  I start it with the following command:
+The Arduino Serial Monitor works great for testing the remote IO as described above.  Once the program is uploaded into the Arduino UNO, you don't need the Arduino IDE anymore.  You can use a simple terminal program instead.  I use minicom from the command line.  You will probably need to install it.  This is simple; just install it the same way you did with the Arduino IDE.  I start it with the following command:
 
 ```
 minicom -D /dev/ttyACM0 -b 115200
