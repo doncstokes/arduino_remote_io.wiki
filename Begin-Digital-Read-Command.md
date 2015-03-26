@@ -16,4 +16,4 @@ See response for the [Digital Read Command](Digital-Read-Command).
 
 Command: B;
 
-Response: See response for the [Digital Read Command](Digital-Read-Command).
+Response: "B;" followed by continuous responses like the [Digital Read Command](Digital-Read-Command).
