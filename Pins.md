@@ -1,6 +1,6 @@
 # Pins
 
-The remote IO configures pins 2 through 7 as digital inputs with pull-up resistors.  A pull-up resistor causes the pin to have an on value by default.  To turn the input off, connect a switch that is wired to the ground pin.  Don't do this to an output, that could damage the Arduino!
+The remote IO configures pins 2 through 7 as digital inputs with pull-up resistors.  A pull-up resistor causes the pin to have an on value by default.  To turn the input off, connect a switch that is wired to the ground pin.  Don't do this to an output; that could damage the Arduino!
 
 Pins 8 through 13 are configured as digital outputs.
 
