@@ -2,7 +2,7 @@
 
 This command will continuously send the same responses as the [Digital Read Command](Digital-Read-Command).
 
-THIS COMMAND IS NOT RECOMMENDED!  The continuous responses send a large amount of data to the host. This could cause buffering on the host and stale data may be processed.  This output can be useful in a terminal window for testing hardware.
+THIS COMMAND IS NOT RECOMMENDED!  The continuous responses send a large amount of data to the host. This could cause buffering on the host and stale data may be processed.  The output from this command can be useful in a terminal window for testing hardware.
 
 ## Command Syntax
 
