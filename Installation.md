@@ -12,7 +12,7 @@ The Arduino IDE is used for compiling the source file and uploading the executab
 
 ### Install the Arduino IDE Using the Ubuntu Software Center
 
-This is technique used by casual users to install any software.  Open the Ubuntu Software Center from the icon on the task bar.  In the search field search for "Arduino IDE".  You should see an item appear for the Arduino IDE.  Select it and click the "Install" button.
+This is the technique used by casual users to install any software.  Open the Ubuntu Software Center from the icon on the task bar.  In the search field, enter "Arduino IDE".  You should see an item appear for the Arduino IDE.  Select it and click the "Install" button.
 
 ### Install the Arduino IDE Using the command line
 
