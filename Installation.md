@@ -18,7 +18,9 @@ This is technique used by casual users to install any software.  Open the Ubuntu
 
 If you are not afraid to use the command line, you can use this command:
 
+```
 sudo apt-get install arduino arduino-core
+```
 
 You will be prompted for the administrator password because installing software on a GNU/Linux machine is a privilege.
 
