@@ -32,4 +32,8 @@ The name of the Arduino IDE executable is "arduino".  Start it the same way you 
 
 Once you have started the Arduino IDE, select the File/Open menu item and navigate to the arduino_remote_io.ino file from the first step and open it.  If the IDE tells you the arduino_remote_io.ino file needs to be in a directory named arduino_remote_io, it will offer to move it - let it.  Now you should see the source code in the IDE.  Use the File/Upload menu item to compile and transfer the executable to the Arduino UNO.  If it worked, you should see a message that says "Done uploading".  Hopefully, you will see no errors.  If you do, one cause may be trouble communicating with the Arduino UNO board.  Sometimes, I use a terminal program to communicate with the Arduino UNO.  If I forget to close it, the port is owned by the terminal program and the IDE cannot access it.  The solution is to simply close the terminal program and retry the operation in the IDE.
 
- minicom -D /dev/ttyACM0 -b 115200
+## Experimenting with a Terminal
+
+```
+minicom -D /dev/ttyACM0 -b 115200
+```
