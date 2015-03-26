@@ -24,3 +24,10 @@ sudo apt-get install arduino arduino-core
 
 You will be prompted for the administrator password because installing software on a GNU/Linux machine is a privilege.
 
+## Start the Arduino IDE
+
+The name of the Arduino IDE executable is "arduino".  Start it the same way you would for any other application (Icon on the task bar, HUD, command line, ...).
+
+## Upload the aurduino_remote_io executable into the Arduino UNO
+
+Once you have started the Arduino IDE, select the File/Open menu item and navigate to the arduino_remote_io.ino file from the first step.  Once opened, you should see the source code in the IDE.
