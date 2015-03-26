@@ -8,10 +8,4 @@ This command can only be issued directly after the B command.  This command stop
 
 ## Response
 
-See response for the [Digital Read Command](Digital-Read-Command).
-
-## Example
-
-Command: S;
-
-Response: "S;"
+S;"
