@@ -26,7 +26,7 @@ You will be prompted for the administrator password because installing software 
 
 ## Start the Arduino IDE
 
-The name of the Arduino IDE executable is "arduino".  Start it the same way you would for any other application (Icon on the task bar, HUD, command line, ...).  The first time you start it, you will probably need to adjust a few settings.  Use the Tools/Board menu item and select the "Arduino UNO".  I am assuming you have an Arduino UNO.  The remote IO program may work on other types of Arduinos, but I have not tried it.  The program would probably need some tweaking for pin differences.  The Tools/Serial Port menu item specifies which serial port to use.  On my Ubuntu GNU/Linux system, the device is /dev/ttyACM0.
+Before you start the Arduino IDE, connector your Arduino UNO to your computer with a USB cable.  This cable provides communication and power for the Arduino UNO.  The name of the Arduino IDE executable is "arduino".  Start it the same way you would for any other application (Icon on the task bar, HUD, command line, ...).  The first time you start it, you will probably need to adjust a few settings.  Use the Tools/Board menu item and select the "Arduino UNO".  I am assuming you have an Arduino UNO.  The remote IO program may work on other types of Arduinos, but I have not tried it.  The program would probably need some tweaking for pin differences.  The Tools/Serial Port menu item specifies which serial port to use.  On my Ubuntu GNU/Linux system, the device is /dev/ttyACM0.
 
 ## Upload the aurduino_remote_io executable into the Arduino UNO
 
