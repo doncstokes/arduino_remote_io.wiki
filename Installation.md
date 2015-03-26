@@ -45,3 +45,7 @@ minicom -D /dev/ttyACM0 -b 115200
 ```
 
 Minicom is is not extremely user friendly, but it works well.  You will notice there is no menu displayed.  To see the menu, type control-A, then Z.  From the menu, you can type the letter of the item you want, like X to exit.  As a shortcut, you can skip the menu when exiting by typing control-A then X. 
+
+## What Next?
+
+This is up to you.  You could write an application that controls the remote IO over the serial port.  Or, you could look at the Arduino Remote IO source code, figure out how it works, and suggest improvements.  I think the best thing you can do is show this to a young person and get them excited about how computers work.  Young people need to understand inventing something with a computer can be more fun than playing computer games.
