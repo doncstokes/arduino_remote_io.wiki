@@ -17,3 +17,11 @@ Turn on output index 5 (pin 13).
 Command: W51;
 
 Response: W;
+
+## Example
+
+Turn off all outputs.
+
+Command: W001020304050;
+
+Response: W;
