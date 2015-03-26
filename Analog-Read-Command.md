@@ -20,4 +20,4 @@ Response: A00;
 
 # Tip
 
-For less than two dollars, you can purchase a TMP36 temperature sensor and connect the Vout lead to one of the Arduino UNO analog input pins.  Connect 5 volts and ground to the other two leads of the sensor (observing polarity).  Use the A command to read the temperature (you must convert the units).
+For less than two dollars, you can purchase a TMP36 temperature sensor and connect the Vout lead to one of the Arduino UNO analog input pins.  Connect 5 volts and ground to the other two leads of the sensor (observing polarity).  Use the [Analog Read](Analog-Read-Command) command to read the temperature (you must convert the units).
