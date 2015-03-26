@@ -1,0 +1,10 @@
+# Commands
+
+Commands to the remote IO begin with a single letter, are followed by parameters, and are terminated with a semicolon (;).
+
+* R: Digital Read
+* W: Digital Write
+* A: Analog Read
+* B: Begin Continuous Digital Read
+* S: Stop Continuous Digital Read
+* V: Get Version
