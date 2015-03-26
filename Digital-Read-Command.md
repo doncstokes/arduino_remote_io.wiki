@@ -7,4 +7,5 @@
 ## Example
 
 Command: R;
+
 Response: R111111;
