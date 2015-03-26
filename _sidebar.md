@@ -1,5 +1,6 @@
 [Home](https://github.com/doncstokes/arduino_remote_io/wiki)  
 [Installation](Installation)  
+[Pins](Pins)  
 [Commands](Commands)  
 * [Digital Read](Digital-Read-Command)
 * [Digital Write](Digital-Write-Command)
