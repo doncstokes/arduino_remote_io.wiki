@@ -43,3 +43,5 @@ The Arduino Serial Monitor works great for testing the remote IO as described ab
 ```
 minicom -D /dev/ttyACM0 -b 115200
 ```
+
+Minicom is is not extremely user friendly, but it works well.  You will notice there is no menu displayed.  To see the menu, type control-A, then Z.  From the menu, you can type the letter of the item you want, like X to exit.  As a shortcut, you can skip the menu when exiting by typing control-A then X. 
