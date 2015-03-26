@@ -8,4 +8,4 @@ This command can only be issued directly after the B command.  This command stop
 
 ## Response
 
-S;"
+"S;"
