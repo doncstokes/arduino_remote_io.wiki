@@ -1,5 +1,7 @@
 # Digital Read Command
 
+This command will read the values of all input pins.
+
 ## Command Syntax
 
 "R;"
