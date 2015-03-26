@@ -1,5 +1,6 @@
 [Home](https://github.com/doncstokes/arduino_remote_io/wiki)  
-[Commands](Commands)
+[Installation](Installation)  
+[Commands](Commands)  
 * [Digital Read](Digital-Read-Command)
 * [Digital Write](Digital-Write-Command)
 * [Analog Read](Analog-Read-Command)
