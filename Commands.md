@@ -5,6 +5,7 @@ Commands to the remote IO begin with a single letter, are followed by parameters
 * R: [Digital Read](Digital-Read-Command)
 * W: [Digital Write](Digital-Write-Command)
 * A: [Analog Read](Analog-Read-Command)
+* P: [PWM Output](Pwm-Command)
 * B: [Begin Continuous Digital Read](Begin-Digital-Read-Command)
 * S: [Stop Continuous Digital Read](Stop-Digital-Read-Command)
 * V: [Get Version](Version-Command)
