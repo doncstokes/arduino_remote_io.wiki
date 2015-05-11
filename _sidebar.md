@@ -5,6 +5,7 @@
   * [Digital Read](Digital-Read-Command)
   * [Digital Write](Digital-Write-Command)
   * [Analog Read](Analog-Read-Command)
+  * [PWM](Pwm-Command)
   * [Begin Continuous Digital Read](Begin-Digital-Read-Command)
   * [Stop Continuous Digital Read](Stop-Digital-Read-Command)
   * [Get Version](Version-Command)
